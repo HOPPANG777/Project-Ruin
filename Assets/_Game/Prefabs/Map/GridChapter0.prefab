@@ -258728,7 +258728,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3394681076868944843, guid: 299029c71fa0bba49a2251f1de3c17b5, type: 3}
       propertyPath: _fixedObstacles.Array.size
-      value: 3
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3394681076868944843, guid: 299029c71fa0bba49a2251f1de3c17b5, type: 3}
       propertyPath: '_exitObstacles.Array.data[0]'
